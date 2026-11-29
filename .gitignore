@@ -1,0 +1,11 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+.vs/
+packages/
+*.user
+*.suo
+# Runtime data (may contain secrets)
+Logs/
+*.db-shm
+*.db-wal
